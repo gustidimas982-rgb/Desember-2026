@@ -1,0 +1,51 @@
+import type { Merchant } from '../types/merchant'
+
+export const merchants: Merchant[] = [
+  {
+    id: 1,
+    name: 'Dapur Bu Sari',
+    city: 'Magelang',
+    tier: 'verified',
+    rating: 4.8,
+    is_open: true,
+    min_order: 50000,
+    promo_text: 'Diskon 10% min. belanja 50rb',
+  },
+  {
+    id: 2,
+    name: 'Kedai Kopi Senja',
+    city: 'Magelang',
+    tier: 'unggulan',
+    rating: 4.7,
+    is_open: true,
+    min_order: 0,
+  },
+  {
+    id: 3,
+    name: 'Warung Makan Pak Budi',
+    city: 'Yogyakarta',
+    tier: 'reguler',
+    rating: 3.8,
+    is_open: false,
+    min_order: 15000,
+  },
+  {
+    id: 4,
+    name: 'Roti Manis Lestari',
+    city: 'Semarang',
+    tier: 'verified',
+    rating: 4.9,
+    is_open: true,
+    min_order: 25000,
+    promo_text: 'Beli 2 gratis 1',
+  },
+  {
+    id: 5,
+    name: 'Camilan Mbak Rina',
+    city: 'Magelang',
+    tier: 'reguler',
+    rating: 3.6,
+    is_open: true,
+    min_order: 10000,
+  },
+]
