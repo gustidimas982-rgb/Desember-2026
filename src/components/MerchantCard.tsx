@@ -52,7 +52,7 @@ export function MerchantCard({ merchant }: MerchantCardProps) {
       </p>
 
       {merchant.promo_text && (
-        <div className="merchant-promo">
+        <div className="promo-box">
           🎉 {merchant.promo_text}
         </div>
       )}
